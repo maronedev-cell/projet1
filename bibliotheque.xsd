@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8?">
+<xsd:schema
+xmlns:tc="http://www.w3.org/2001/XMLNSchema"
+xmlns:tc="http://example.org/catalogue"
+xmlns:tc="http://example.org/emprunts"
+xmlns:tc="http://example.org/etudiant"
+targetNamespace="http://example.org/bibliotheque"
+xmlns="http://example.org/bibliotheque"
+elementFormDefault="qualified">
+<!-element racine de la bibliotheque-->
+<xsd:element name="bibliotheque">
+    <xsd:complexType>
+        <xsd:sequence>
+            <!-catalogue des livres -->
+            <xsd:element name="catalogue"
+            type="cat:catalogueType" minoccurs="1" />
+
+            <!-liste des etudiant -->
+            <xsd:element name="etudiants"
+            type="etu:etudiantsType" minoccurs="0" />
+
+            <!-Emprunt en cours -->
+            <xsd:element name="emprunts"
+            type="emp:empruntsType" minoccurs="0" />
+        </xsd:sequence>
+        <xsd:attribute name="nom"
+        type="xsd:string"use="required"/>
+        <xsd:attribute name="ville"
+        type="xsd:string"use="required"/>
+        <xsd:attribute 
+        name="anneeCreation" type="tc:AnneeType"use="optional"/>
+    </xsd:complexType>
+</xsd:element>
+
+        <!--Definition de type complexes utilisés-->
+        <xsd:complexType name="catalogueType">
+            </xsd:sequence>
+                <xsd:element name="livre"
+                type="cat:LivreType"
+                maxOccurs="unbounded"/>
+            </xsd:sequence>
+        </xsd:complexType>
+
+        <xsd:complexType name="etudiantsType">
+            </xsd:sequence>
+                <xsd:element name="etudiant"
+                type="etu:EtudiantType"
+                maxOccurs="unbounded"/>
+            </xsd:sequence>
+        </xsd:complexType>
+
+        <xsd:complexType name="empruntsType">
+            </xsd:sequence>
+                <xsd:element name="emprunt"
+                type="emp:EmpruntType"
+                maxOccurs="unbounded"/>
+            </xsd:sequence>
+        </xsd:complexType>
+</xsd:schema>

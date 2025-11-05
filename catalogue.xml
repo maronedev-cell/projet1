@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<<bibliotheque xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="biblioteque.xsd">
+<catalogue>
+    <livre langue="fr">
+        <isbn>123-4-5678-9012-3</isbn>
+        <titre>Introduction aux algerithmes et 
+            structures de données</titre>
+            <auteur>
+                <auteure>Jean Dupont</auteure>
+            </auteur>
+            <editeur>Edition Techniques</editeur>
+            <annee>2015</annee>
+            <categorie>informatique</categorie>
+            <exemplaire>12</exemplaire>
+    </livre>
+
+    <livre langue="en">
+        <isbn>978-1-2345-6789-7</isbn>
+        <tire>Fundamentals of Mathematical analysis</tire>
+        <auteur>
+            <auteur>Mary Johnson</auteur>
+            <auteur>Alan T. Reed</auteur>
+        </auteur>
+        <editeur>Academic press</editeur>
+        <annee>2008</annee>
+        <categorie>mathematique</categorie>
+        <exemplaire>30</exemplaire>
+    </livre>
+
+    <livre langue="ar">
+        <isbn>456-7-8901-2345-6</isbn>
+        <tire>Physique génerale pour ingénieurs</tire>
+        <auteur>
+            <auteur>Marie Dupont</auteur>
+        </auteur>
+        <editeur>TechBooks</editeur>
+        <annee>2018</annee>
+        <categorie>physique</categorie>
+        <exemplaire>4</exemplaire>
+    </livre>
+
+    <livre langue="fr">
+        <isbn>321-0-9876-5432-1</isbn>
+        <tire>les Grandes Figures De L'histoire moderne</tire>
+        <auteur>
+            <auteur>Claire Martin</auteur>
+            <auteur>Louis Bernard</auteur>
+            <auteur>Elodie Faure</auteur>
+            <auteur>Pauline Moreau</auteur>
+            <auteur>Henri Leclerc</auteur>
+        </auteur>
+        <editeur>Histoire et Cie</editeur>
+        <annee>1870</annee>
+        <categorie>Histoire</categorie>
+        <exemplaire>7</exemplaire>
+    </livre>
+
+    <livre langue="en">
+        <isbn>555-6-1111-2222-8</isbn>
+        <tire>Moderne litterature:essays and criticism</tire>
+        <auteur>
+            <auteur>Rebecca Moore</auteur>
+        </auteur>
+        <editeur>World lit Publishing</editeur>
+        <annee>2020</annee>
+        <categorie>Littérature</categorie>
+        <exemplaire>45</exemplaire>
+    </livre>
+</catalogue>

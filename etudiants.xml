@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bibliotheque xmlns:xsi="http://www .w3.org /2001/
+XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="biblioteque.xsd">
+<etudiants>
+    <etudiant id="ETU001">
+        <nom>Marone</nom>
+        <prenom>Aissatou</prenom>
+        <email>aissatou.marone@isep.sn</email>
+        <filiere>Informatique</filiere>
+    </etudiant>
+
+    <etudiant id="ETU002">
+        <nom>Diop</nom>
+        <prenom>mamadou</prenom>
+        <email>mamadou.diop@isep.sn</email>
+        <filiere>Mathematique</filiere>
+    </etudiant>
+
+    <etudiant id="ETU001">
+        <nom>Ba</nom>
+        <prenom>Fatou</prenom>
+        <email>fatou.ba@isep.sn</email>
+        <filiere>Physique</filiere>
+    </etudiant>
+</etudiants>

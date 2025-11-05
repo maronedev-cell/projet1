@@ -1,0 +1,60 @@
+?xml version="1.0" encoding="UTF-8?">
+<xsd:schema
+xmlns:="http://www.w3.org/2001/XMLNSchema"
+argetNamespace="http://example.org/bibliotheque"
+xmlns="http://example.org/bibliotheque"
+elementFormDefault="qualified">
+<xsd:import namespace="http://www.univ-sn.org/type-communs
+SchemaLocation="types-communs.xsd">
+<xsd:simpleType name="ISBN">
+    <xsd:restriction base="xsd:string">
+        <xsd:pattern value="\d{3}-\d{4}-\d"/>
+    <xsd:restriction>
+</xsd:simpleType>
+
+<xsd:simpleType name="TitreType">
+    <xsd:restriction base="xsd:string">
+        <xsd:minlength value="1"/>
+        <xsd:maxlength value="200"/>
+    </xsd:restriction>
+</xsd:simpleType>
+
+<xsd:simpleType name="AuteurType">
+    <xsd:restriction base="xsd:string">
+        <xsd:minlength value="1"/>
+        <xsd:maxlength value="100"/>
+    </xsd:restriction>
+</xsd:simpleType>
+
+<xsd:simpleType name="LangueType">
+    <xsd:restriction base="xsd:string">
+        <xsd:enumeration value="fr"/>
+        <xsd:enumeration value="en"/>
+        <xsd:enumeration value="ar"/>
+        <xsd:enumeration value="es"/>
+    </xsd:restriction>
+</xsd:simpleType>
+
+<xsd:simpleType name="CatalogueType">
+    <xsd:restriction base="xsd:string">
+        <xsd:restriction value="informatique"/>
+        <xsd:restriction value="mathematique"/>
+        <xsd:restriction value="physique"/>
+        <xsd:restriction value="litterature"/>
+        <xsd:restriction value="histoire"/>
+    </xsd:restriction>
+</xsd:simpleType>
+
+<xsd:simpleType name="AnneeType">
+    <xsd:restriction base="xsd:gYear">
+        <xsd:minInclusive value="1500"/>
+    </xsd:restriction>
+</xsd:simpleType>
+
+<xsd :simpleType name="ExemplairesType">
+    <xsd:restriction base="xsd:integer">
+        <xsd:minInclusive value="0"/>
+        <xsd:maxInclusive value="1"/>
+    </xsd:restriction>
+</xsd:simpleType>
+</xsd:schema>
